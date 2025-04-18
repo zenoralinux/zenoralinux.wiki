@@ -1,25 +1,31 @@
+# Carburetor RC (Git) ‐ Browse anonymously (vpn)
 ---
 
-## 🚀 **Download ISO**  
-- Harch Gnome pro [Download ISO](https://github.com/harchlinux/harch-gnome-pro/releases)  
-- Harch KDE Plasma [Download ISO](https://github.com/harchlinux/harch-gnome-pro/releases)  
+## What is Carburetor?
+Discover anonymous browsing with Carburetor on your phones and computers. Tailored for GNOME, it's your hidden superhero for online adventures, powered by TOR. Carburetor provides a local TOR proxy that hides your IP, ensuring your Internet activities remain encrypted, anonymized, and untraceable. Don't get your hands dirty with system files anymore – just tap into the app, keeping your online world safe and private. Customize settings if you want, but you don't have to. Carburetor is Free Software and puts you in control. No worries, just enjoy your anonymous browsing!
 
+---
 
-## ⚙️ **Configuration**  
-- [Desktop Environments](Desktop-Environments)  
-- [Network Setup](Network)  
-- [Package Management](Package-Management) *(e.g., custom pacman wrappers)*  
+## **Installation on Harch Linux**  
+Follow these steps to install `carburetor-rc-git` from the AUR (Arch User Repository):
 
-## 📚 **Documentation**  
-- [System Architecture](Architecture)  
-- [Kernel/Driver Notes](Kernel-Drivers)  
-- [Building from Source](Building) *(if applicable)*  
+1.Install  
+   - Ensure base development tools and Git are installed:  
 
-## ❓ **FAQ & Troubleshooting**  
-- [Common Issues](Common-Issues)  
-- [Boot Problems](Boot-Problems)  
-- [How to Contribute](Contributing)  
+    yay -Syu aur/carburetor-rc-git
+     
 
-## 📡 **Browse anonymously (vpn)**
-- [Carburetor RC (AUR)   wiki](https://github.com/harchlinux/harchlinux/wiki/Carburetor-RC-(Git)-%E2%80%90-Browse-anonymously-(vpn))  
-- [hiddify Next (AUR) wiki](https://github.com/harchlinux/harchlinux/wiki/hiddify-Next--%E2%80%90-Secure-&-Anonymous-Browsing)  
+## **Basic Usage**  
+After installation :
+ Click on the carburetor icon:
+
+![Screenshot from 2025-04-19 00-35-56](https://github.com/user-attachments/assets/f248cc80-074a-4c72-83c5-4035e8129ac8)
+
+ Then click on the Connect button to start the connection.
+
+![Screenshot from 2025-04-19 00-37-29](https://github.com/user-attachments/assets/fd024798-f0cb-48ac-aa69-ef8c62d48dbb)
+
+Once connected, go to the top menu and choose "Set Proxy" to route all your traffic through Carburetor. This lets you browse freely without restrictions, keeping your connection secure and private.
+
+![Screenshot from 2025-04-19 00-37-50](https://github.com/user-attachments/assets/7bbb0634-de2e-418a-beb3-fe65e4a345cb)
+

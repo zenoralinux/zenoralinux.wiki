@@ -31,7 +31,7 @@ Once connected, go to the top menu and choose "Set Proxy" to route all your traf
 
 
 # 2-hiddify Next  ‐ Secure & Anonymous Browsing
-what is hiddify?
+## what is hiddify?
 **hiddify ** is a privacy-focused application that enables secure and anonymous browsing by masking your IP and encrypting internet traffic. It works as a local proxy/VPN, ensuring your online activities remain untraceable.  
 
 ✔ **No configuration needed** – Works out of the box.  

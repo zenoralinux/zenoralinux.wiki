@@ -27,4 +27,5 @@ After installation :
 
 Once connected, go to the top menu and choose "Set Proxy" to route all your traffic through Carburetor. This lets you browse freely without restrictions, keeping your connection secure and private.
 
+![Screenshot from 2025-04-19 00-37-50](https://github.com/user-attachments/assets/7bbb0634-de2e-418a-beb3-fe65e4a345cb)
 

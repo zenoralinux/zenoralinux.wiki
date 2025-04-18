@@ -17,14 +17,14 @@ Follow these steps to install `carburetor-rc-git` from the AUR (Arch User Reposi
 
 ## **Basic Usage**  
 After installation :
-### Click on the carburetor icon:
+ Click on the carburetor icon:
 
 ![Screenshot from 2025-04-19 00-35-56](https://github.com/user-attachments/assets/f248cc80-074a-4c72-83c5-4035e8129ac8)
 
-### Then click on the Connect button to start the connection.
+ Then click on the Connect button to start the connection.
 
 ![Screenshot from 2025-04-19 00-37-29](https://github.com/user-attachments/assets/fd024798-f0cb-48ac-aa69-ef8c62d48dbb)
 
-### Once connected, go to the top menu and choose "Set Proxy" to route all your traffic through Carburetor. This lets you browse freely without restrictions, keeping your connection secure and private.
+Once connected, go to the top menu and choose "Set Proxy" to route all your traffic through Carburetor. This lets you browse freely without restrictions, keeping your connection secure and private.
 
 

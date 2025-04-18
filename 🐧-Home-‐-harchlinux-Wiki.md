@@ -20,6 +20,6 @@
 - [Boot Problems](Boot-Problems)  
 - [How to Contribute](Contributing)  
 
-## 📡 ** Browse anonymously (vpn)**
+## 📡 **Browse anonymously (vpn)**
 - [Carburetor RC (AUR)   wiki](https://github.com/harchlinux/harchlinux/wiki/Carburetor-RC-(Git)-%E2%80%90-Browse-anonymously-(vpn))  
 - [hiddify Next (AUR) wiki](https://github.com/harchlinux/harchlinux/wiki/hiddify-Next--%E2%80%90-Secure-&-Anonymous-Browsing)  

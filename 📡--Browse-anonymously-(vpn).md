@@ -6,16 +6,15 @@ Discover anonymous browsing with Carburetor on your phones and computers. Tailor
 
 ---
 
-## **Installation on Harch Linux**  
+## ** 📥 Installation on Harch Linux**  
 Follow these steps to install `carburetor-rc-git` from the AUR (Arch User Repository):
 
-1.Install  
-   - Ensure base development tools and Git are installed:  
+ - Ensure base development tools and Git are installed:  
 
     yay -Syu aur/carburetor-rc-git
      
 
-## **Basic Usage**  
+## **  🚀 Basic Usage**  
 After installation :
  Click on the carburetor icon:
 
@@ -31,7 +30,7 @@ Once connected, go to the top menu and choose "Set Proxy" to route all your traf
 
 
 
-# hiddify Next  ‐ Secure & Anonymous Browsing
+# 2-hiddify Next  ‐ Secure & Anonymous Browsing
 what is hiddify?
 **hiddify ** is a privacy-focused application that enables secure and anonymous browsing by masking your IP and encrypting internet traffic. It works as a local proxy/VPN, ensuring your online activities remain untraceable.  
 

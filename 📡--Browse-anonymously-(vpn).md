@@ -6,7 +6,7 @@ Discover anonymous browsing with Carburetor on your phones and computers. Tailor
 
 ---
 
-## ** 📥 Installation on Harch Linux**  
+## **📥 Installation on Harch Linux**  
 Follow these steps to install `carburetor-rc-git` from the AUR (Arch User Repository):
 
  - Ensure base development tools and Git are installed:  
@@ -14,7 +14,7 @@ Follow these steps to install `carburetor-rc-git` from the AUR (Arch User Reposi
     yay -Syu aur/carburetor-rc-git
      
 
-## **  🚀 Basic Usage**  
+## **🚀 Basic Usage**  
 After installation :
  Click on the carburetor icon:
 

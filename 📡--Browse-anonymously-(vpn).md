@@ -72,10 +72,10 @@ yay -S aur/hiddify
 
 ## ❓ FAQ  
 
-### **Q: Does Hidify Next Gen log user data?**  
+**Q: Does Hidify Next Gen log user data?**  
 **A:** No. It’s open-source and designed for zero logging.  
 
-### **Q: Can I use it with other VPNs?**  
+**Q: Can I use it with other VPNs?**  
 **A:** Yes, but simultaneous use may cause conflicts.  
 
 ---

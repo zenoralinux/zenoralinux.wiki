@@ -1,5 +1,5 @@
-
-**Hidify ** is a privacy-focused application that enables secure and anonymous browsing by masking your IP and encrypting internet traffic. It works as a local proxy/VPN, ensuring your online activities remain untraceable.  
+what is hiddify?
+**hiddify ** is a privacy-focused application that enables secure and anonymous browsing by masking your IP and encrypting internet traffic. It works as a local proxy/VPN, ensuring your online activities remain untraceable.  
 
 ✔ **No configuration needed** – Works out of the box.  
 ✔ **Free & Open Source (FOSS)** – No hidden tracking.  

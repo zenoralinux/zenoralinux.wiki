@@ -70,23 +70,5 @@ yay -S aur/hiddify
 
 ---
 
-## ❓ FAQ  
-
-**Q: Does Hidify Next Gen log user data?**  
-**A:** No. It’s open-source and designed for zero logging.  
-
-**Q: Can I use it with other VPNs?**  
-**A:** Yes, but simultaneous use may cause conflicts.  
-
----
-
-## 📜 License  
-`GPL-3.0` – [View Source Code](https://github.com/hiddify/hiddify-app?tab=License-1-ov-file)  
-
----
-
-## 📢 Support  
-- **Report Issues:** [GitHub Issues](https://github.com/hidify/)  
-
 
 

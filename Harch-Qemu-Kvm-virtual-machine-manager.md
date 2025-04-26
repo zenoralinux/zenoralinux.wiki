@@ -29,13 +29,9 @@ By auto-loading the necessary modules at boot, this package helps users:
 ---
 
 ## 🛠 Installation
-
-To install the package manually:
-
-sudo pacman -U your-package-name.pkg.tar.zst
-If the package is available in your repository:
-
-sudo pacman -S package-name
+```
+sudo pacman -S Harch-qemu-kvm
+```
 ---
 
 ## 🔧 Installing Virtual Machine Drivers in KVM
@@ -47,15 +43,18 @@ When setting up virtual machines with KVM, it's essential to install and configu
 The QEMU Guest Agent provides an interface for the host system to communicate with the guest virtual machine (VM) and is crucial for advanced features like shutting down or pausing VMs from the host. To install the QEMU Guest Agent inside your VM:
 
 For Ubuntu/Debian-based systems:
-
+```
 sudo apt-get install qemu-guest-agent
+```
 For Arch Linux:
-
+```
 sudo pacman -S qemu-guest-agent
+```
 Once installed, enable and start the service:
-
+```
 sudo systemctl enable qemu-guest-agent
 sudo systemctl start qemu-guest-agent
+```
 This allows the host to interact with the VM and provides additional features like file transfer, clipboard sharing, and automatic shutdown.
 
 ### 2. VirtIO Drivers (For Better Performance)
@@ -78,29 +77,34 @@ The virtio module should already be part of the Linux kernel, but installing the
 For better graphical performance and enhanced display capabilities (especially if running a graphical desktop environment inside the VM), you can install the SPICE server and QXL video drivers:
 
 For Linux-based guests:
-
+```
 sudo pacman -S xf86-video-qxl spice-vdagent
+```
 For Windows-based guests, you need to install the SPICE Guest Tools from the VirtIO ISO.
 
 ### 4. Enable Clipboard Sharing (For Linux Guests)
 
 To enable clipboard sharing (copy/paste functionality) between the host and guest, make sure the spice-vdagent is installed and running inside the guest:
-
+```
 sudo systemctl enable spice-vdagentd
 sudo systemctl start spice-vdagentd
+
+```
 This will allow you to copy text and files between the host and the guest using the clipboard.
 
 ---
 
 ## 🔍 How It Works
 Upon installation, the package creates a systemd modules-load configuration file at:
-
+```
 /etc/modules-load.d/kvm.conf
+```
 This file includes the following lines:
-
+```
 kvm
 kvm_intel
 kvm_amd
+```
 Systemd will load these modules during boot, and the kernel automatically ignores incompatible modules.
 
 ---
@@ -108,14 +112,18 @@ Systemd will load these modules during boot, and the kernel automatically ignore
 ## 🏁 Verifying Module Status
 
 To check if the KVM modules are loaded:
-
+```
 lsmod | grep kvm
+```
 Check CPU virtualization support:
-
+```
 lscpu | grep Virtualization
-Inspect system logs for KVM-related messages:
+```
 
+Inspect system logs for KVM-related messages:
+```
 dmesg | grep kvm
+```
 ---
 
 ## ⚙️ BIOS/UEFI Requirement

@@ -1,4 +1,6 @@
 
+<img src="https://github.com/user-attachments/assets/0894c7b6-6469-4858-a273-5f9d72efcd02" width="50%">
+
 # OpenRGB Installation & Configuration
 
 Welcome to the **OpenRGB Installation & Configuration** documentation. This guide will help you to install **OpenRGB**, automatically set up necessary dependencies, and configure required **udev** rules for controlling RGB devices on your Arch Linux system.

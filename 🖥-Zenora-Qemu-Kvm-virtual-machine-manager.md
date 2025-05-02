@@ -32,7 +32,7 @@ By auto-loading the necessary modules at boot, this package helps users:
 
 ## 🛠 Installation
 ```
-sudo pacman -S Harch-qemu-kvm
+sudo pacman -S zenora-qemu-kvm
 ```
 ---
 
@@ -48,7 +48,7 @@ For Ubuntu/Debian-based systems:
 ```
 sudo apt-get install qemu-guest-agent
 ```
-For Arch Linux:
+For zenora Linux:
 ```
 sudo pacman -S qemu-guest-agent
 ```
@@ -70,7 +70,7 @@ For Windows VMs:
 - Attach the ISO to the VM's virtual CD/DVD drive.
 - Inside the guest OS, open the VirtIO CD and install the necessary drivers for network, disk, and other devices.
 
-For Linux-based VMs (Arch Linux example):
+For Linux-based VMs (zenora Linux example):
 sudo pacman -S virtio
 The virtio module should already be part of the Linux kernel, but installing the virtio package ensures that all tools and utilities for managing VirtIO devices are installed.
 

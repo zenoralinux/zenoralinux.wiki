@@ -35,7 +35,7 @@ This package ensures that all **OpenRGB** dependencies are correctly installed a
 ## 🛠️ Installation
 
 ```bash
-sudo pacman -Syu harch-openrgb
+sudo pacman -Syu zenora-openrgb
 ```
 
 This will install **OpenRGB**, **i2c-tools**, and **libusb**, which are essential for device communication and control.

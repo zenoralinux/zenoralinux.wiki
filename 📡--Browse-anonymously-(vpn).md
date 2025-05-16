@@ -1,4 +1,4 @@
-# 1-Carburetor RC (Git) ‐ Browse anonymously (vpn)
+1-Carburetor RC (Git) ‐ Browse anonymously (vpn)
 ---
 
 ## What is Carburetor?
